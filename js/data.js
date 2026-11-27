@@ -568,15 +568,14 @@ window.SITE_DATA = {
   funding: [
     {
       type: "grant",
-      confidential: true,
       badgeEn: "National Grant · Principal Investigator",
       badgeZh: "国家级科研基金 · 主持",
       titleEn: "National Natural Science Foundation of China (NSFC) — Young Scientists Fund (Category C)",
       titleZh: "国家自然科学基金青年科学基金项目（C类）",
       roleEn: "Principal Investigator (PI)",
       roleZh: "项目负责人（主持）",
-      metaEn: "Specific project title and grant identifier are withheld for confidentiality.",
-      metaZh: "具体课题名称及项目信息按保密要求暂不公开。"
+      metaEn: "",
+      metaZh: ""
     },
     {
       type: "fellowship",

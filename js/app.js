@@ -400,6 +400,13 @@
         const featuredClass = item.type === "grant" ? "featured" : "";
         const noteIcon = item.confidential ? ICONS.lock : ICONS.globe;
 
+        const noteHtml = meta
+          ? `<div class="funding-note">
+              ${noteIcon}
+              <span>${escapeHtml(meta)}</span>
+            </div>`
+          : "";
+
         return `
           <article class="funding-card ${featuredClass}">
             <span class="funding-badge">
@@ -408,10 +415,7 @@
             </span>
             <h3>${escapeHtml(title)}</h3>
             <p class="funding-role">${escapeHtml(role)}</p>
-            <div class="funding-note">
-              ${noteIcon}
-              <span>${escapeHtml(meta)}</span>
-            </div>
+            ${noteHtml}
           </article>
         `;
       })
