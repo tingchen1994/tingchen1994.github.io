@@ -1,0 +1,6 @@
+# Keep local PDFs and OS metadata out of the public repository
+*.pdf
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
